@@ -6,6 +6,14 @@
   Building AI systems that work in production, not just in notebooks.
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ORTEGAsergio98/ORTEGAsergio98/output/robot-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ORTEGAsergio98/ORTEGAsergio98/output/robot-light.svg">
+    <img alt="Quadruped robot scanning and collecting my GitHub contributions" src="https://raw.githubusercontent.com/ORTEGAsergio98/ORTEGAsergio98/output/robot-light.svg">
+  </picture>
+</p>
+
 ---
 
 ### 🚀 About me
